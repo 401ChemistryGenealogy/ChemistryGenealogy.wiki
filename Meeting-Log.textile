@@ -19,5 +19,5 @@
 |Date|January 15, 2016|
 |Formality|Formal|
 |Participants|Cole, Connor, Daniel, Josh, Steve, Theresa|
-|Minutes|2 hours|
+|Minutes|5 hours|
 |Agenda|Meeting with the professor and TA<li>Clarified on some questions concerning importing and repository use.</li><li>Discussion on using use cases and user stories.</li>|
