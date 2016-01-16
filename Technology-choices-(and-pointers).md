@@ -63,6 +63,7 @@ requirement: 4. Maintaining an audit trail of edits
 
 choice: [django-reversion](https://github.com/etianen/django-reversion)
 description: "django-reversion is an extension to the Django web framework that provides comprehensive version control facilities."
+
 reason: This project has the most stars out of the similar projects in GitHub. 
 
 ---
