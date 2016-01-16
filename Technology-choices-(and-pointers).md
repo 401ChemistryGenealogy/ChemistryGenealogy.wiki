@@ -8,7 +8,7 @@ A primary use case of our browser side application will be to visualize and expl
 
 # Tier 2
 
-Our application server will be a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Ruby on Rails](http://rubyonrails.org/) (RoR) app. Like angular RoR has a proven track record of success with a very large and active community, and so we can again expect to find many online tutorials and various resources. RoR also has a reputation for being relatively easy to pick up and for fast prototyping. With the [latest version] (http://weblog.rubyonrails.org/releases/) there is the addition of a [API mode](http://weblog.rubyonrails.org/releases/). The mode is an integration of the (rails-api)[https://github.com/rails-api/rails-api] project which has a history reaching back at least 4 years, so the maturity of this feature is present. [RoR resources](#ror_resources) 
+Our application server will be a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Ruby on Rails](http://rubyonrails.org/) (RoR) app. Like angular RoR has a proven track record of success with a very large and active community, and so we can again expect to find many online tutorials and various resources. RoR also has a reputation for being relatively easy to pick up and for fast prototyping. With the [latest version] (http://weblog.rubyonrails.org/releases/) there is the addition of a [API mode](http://weblog.rubyonrails.org/releases/). The mode is an integration of the [rails-api](https://github.com/rails-api/rails-api) project which has a history reaching back at least 4 years, so the maturity of this feature is present. [RoR resources](#ror_resources) 
 
 # Tier 3
 
