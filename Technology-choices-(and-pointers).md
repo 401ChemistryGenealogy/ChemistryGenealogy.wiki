@@ -1,3 +1,10 @@
+(Application Tech)[#application_tech]
+(Implementation Tech)[#implementation_tech]
+
+# application_tech
+
+This is an over view of the general technologies chosen for the application.
+
 The application will be a 3-tier web application. A 3-tier application typically exposes a GUI application to the end-user that acts as a client to a server that consists of business and database manipulation logic. This makes up the first and second tier. The third tier is the database. 
 
 # Tier 1
@@ -13,6 +20,20 @@ Our application server will be a [RESTful](https://en.wikipedia.org/wiki/Represe
 # Tier 3
 
 The database layer will be an [MySql server](https://www.mysql.com/). Again the factors that influenced this decision are primarily related to popularity. A high degree of popularity implies sufficient online resources and tutorials. MySql has been noted to be [very popular](https://www.wikivs.com/wiki/MySQL_vs_PostgreSQL#Popularity) in web applications. [MySql resources](#mysql_resources)
+
+
+# implementation_tech
+
+These are choices for technologies required to implement specific requirements of the system.
+
+# audit trail
+
+requirement: 4. Maintaining an audit trail of edits
+
+(paper trail)[https://github.com/airblade/paper_trail]
+description: "Track changes to your models, for auditing or versioning. See how a model looked at any stage in its lifecycle, revert it to any version, or restore it after it has been destroyed."
+This project is under active development and has thorough documentation. 
+
 
 ### angular_resources
 [intro video tutorial](http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro)
