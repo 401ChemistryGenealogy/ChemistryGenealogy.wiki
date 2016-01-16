@@ -47,12 +47,23 @@ These are choices for technologies required to implement specific requirements o
 
 ### audit trail
 
+.v1
+
 requirement: 4. Maintaining an audit trail of edits
 
 choice: [paper trail](https://github.com/airblade/paper_trail)
 description: "Track changes to your models, for auditing or versioning. See how a model looked at any stage in its lifecycle, revert it to any version, or restore it after it has been destroyed."
 
 reason: This project is under active development, has thorough documentation and 3755 stars on GitHub. 
+
+.v2
+
+requirement: 4. Maintaining an audit trail of edits
+
+
+choice: [django-reversion](https://github.com/etianen/django-reversion)
+description: "django-reversion is an extension to the Django web framework that provides comprehensive version control facilities."
+reason: This project has the most stars out of the similar projects in GitHub. 
 
 ---
 
