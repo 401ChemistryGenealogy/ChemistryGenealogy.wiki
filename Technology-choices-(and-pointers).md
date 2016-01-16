@@ -15,7 +15,7 @@ Our application server will be a [RESTful](https://en.wikipedia.org/wiki/Represe
 The database layer will be an [MySql server](https://www.mysql.com/). Again the factors that influenced this decision are primarily related to popularity. A high degree of popularity implies sufficient online resources and tutorials. MySql has been noted to be [very popular](https://www.wikivs.com/wiki/MySQL_vs_PostgreSQL#Popularity) in web applications. [MySql resources](#mysql_resources)
 
 ### angular_resources
-[intro video tutorial -- compliments Cole Evans](http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro)
+[intro video tutorial](http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro)
 ### d3_resources
 ### ror_resources
 ### mysql_resources
