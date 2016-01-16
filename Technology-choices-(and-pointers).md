@@ -24,7 +24,14 @@ In order to separate the concerns of the back and front ends we will deploy two 
 
 The frontend server will be a [node.js](https://nodejs.org/en/) application using the [express](http://expressjs.com/) framework. We will also contain a javascript [build tool](http://walkercoderanger.com/blog/2015/06/state-of-js-build-tools-2015/) that will allow us to [minify](https://developers.google.com/speed/docs/insights/MinifyResources?hl=en) our static resources. Furthermore, the frontend server will use [gzip](http://inspiredjw.com/do-not-forget-to-use-gzip-for-express/) to further minimize the payload. 
 
+
+.v1
+
 Our backend server will be a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Ruby on Rails](http://rubyonrails.org/) (RoR) app. Like angular RoR has a proven track record of success with a very large and active community, and so we can again expect to find many online tutorials and various resources. RoR also has a reputation for being relatively easy to pick up and for fast prototyping. With the [latest version] (http://weblog.rubyonrails.org/releases/) there is the addition of a API mode. Using this mode we can limit the scope of the RoR app to performing RESTful services. The API mode is an integration of the [rails-api](https://github.com/rails-api/rails-api) project which has a history reaching back at least 4 years, so the maturity of this feature is present. [RoR resources](#ror_resources) 
+
+.v2
+
+Our backend server will be a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Python Django](https://www.djangoproject.com/) app.  Like angular django has a proven track record of success with a very large and active community, and so we can again expect to find many online tutorials and various resources. Django also has a reputation for being relatively easy to pick up and for fast prototyping. 
 
 ---
 
