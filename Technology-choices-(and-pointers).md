@@ -1,5 +1,6 @@
-(Application Tech)[#application_tech]
-(Implementation Tech)[#implementation_tech]
+[Application Tech](#application_tech)
+
+[Implementation Tech](#implementation_tech)
 
 # application_tech
 
@@ -30,9 +31,10 @@ These are choices for technologies required to implement specific requirements o
 
 requirement: 4. Maintaining an audit trail of edits
 
-(paper trail)[https://github.com/airblade/paper_trail]
+choice: [paper trail](https://github.com/airblade/paper_trail)
 description: "Track changes to your models, for auditing or versioning. See how a model looked at any stage in its lifecycle, revert it to any version, or restore it after it has been destroyed."
-This project is under active development and has thorough documentation. 
+
+reason: This project is under active development, has thorough documentation and 3755 stars on GitHub. 
 
 
 ### angular_resources
