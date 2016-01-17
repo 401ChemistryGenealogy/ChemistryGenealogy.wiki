@@ -82,7 +82,9 @@ reason: There are a plethora of examples and a number of books written about thi
 
 ### angular_resources
 [intro video tutorial](http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro)
+
 [free ebook](http://fastandfluid.com/publicdownloads/AngularJSIn60MinutesIsh_DanWahlin_May2013.pdf)
+
 ---
 
 ### ror_resources
