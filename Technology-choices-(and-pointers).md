@@ -10,7 +10,7 @@ This is an over view of the general technologies chosen for the application.
 
 The application will be a 3-tier web application. A 3-tier application typically exposes a GUI application to the end-user that acts as a client to a server that consists of business and database manipulation logic. This makes up the first and second tier. The third tier is the database. 
 
-![3-tier-architecture](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/three-tier.svg)
+![](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/three-tier.svg)
 
 ---
 
