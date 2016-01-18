@@ -1,3 +1,5 @@
+[meeting logs](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Meeting-Log)
+
 # Sprint 1
 
 [Technology choices and pointers](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Technology-choices-(and-pointers))
