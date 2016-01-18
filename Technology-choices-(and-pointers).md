@@ -47,6 +47,18 @@ The database layer will be an [MySql server](https://www.mysql.com/). Again the 
 
 These are choices for technologies required to implement specific requirements of the system.
 
+### importing dbpedia 
+
+requirement: 2. 2. Importing information on scientists and research publications (papers and theses) in standard formats (dbpedia, bibtex, pubmed)
+
+technology: 
+> [SPARQL](https://en.wikipedia.org/wiki/SPARQL) [dbpedia example](https://en.wikipedia.org/wiki/DBpedia#Examples)
+> [bibtex](https://github.com/vkaravir/bib-publication-list)
+> [pubmed](https://nsaunders.wordpress.com/2010/09/29/pubmed-searching-experiments-in-javascript/)
+
+___
+
+
 ### audit trail
 
 .v1
