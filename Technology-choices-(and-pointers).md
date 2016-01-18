@@ -53,7 +53,9 @@ requirement: 2. 2. Importing information on scientists and research publications
 
 technology: 
 > [SPARQL](https://en.wikipedia.org/wiki/SPARQL) [dbpedia example](https://en.wikipedia.org/wiki/DBpedia#Examples)
+
 > [bibtex](https://github.com/vkaravir/bib-publication-list)
+
 > [pubmed](https://nsaunders.wordpress.com/2010/09/29/pubmed-searching-experiments-in-javascript/)
 
 ___
