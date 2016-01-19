@@ -2,6 +2,8 @@
 
 [Implementation Tech](#implementation_tech)
 
+___quick overview___: we're going to use an Angular-Django-MySQL stack. 
+
 ---
 
 # application_tech
