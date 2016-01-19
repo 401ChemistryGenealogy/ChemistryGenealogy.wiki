@@ -4,6 +4,8 @@
 
 ___quick overview___: we're going to use an Angular-Django-MySQL stack. 
 
+please read the [initial software design first](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Initial-Software-Design)
+
 ---
 
 # application_tech
