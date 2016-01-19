@@ -6,7 +6,7 @@
 
 |Date|January 12, 2016|
 |Formality|Formal|
-|Participants|Connor, Daniel, Ji Hwan Kim, Steve|
+|Participants|Connor, Daniel, Ji Hwan, Steve|
 |Minutes|10 minutes|
 |Agenda|Meeting with the client.|
 
@@ -18,6 +18,6 @@
 
 |Date|January 15, 2016|
 |Formality|Formal|
-|Participants|Cole, Connor, Daniel, Ji Hwan Kim, Steve, Theresa|
+|Participants|Cole, Connor, Daniel, Ji Hwan, Steve, Theresa|
 |Minutes|5 hours|
 |Agenda|Meeting with the professor and TA<li>Clarified on some questions concerning importing and repository use.</li><li>Discussion on using use cases and user stories.</li>|
