@@ -49,7 +49,7 @@ ___
 
  * Functional Requirement 1: Registration and Login
 
-    * Reason:
+    * Reason: I've done some research on this before and have a general interest in it.
 
   ___
 
