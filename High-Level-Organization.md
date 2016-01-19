@@ -3,7 +3,7 @@
 
  * Functional Requirement 2: E2. Importing information on scientists and research publications (papers and theses) in 
      standard formats (dbpedia, bibtex, pubmed)
-     reason: 
+ reason: 
  ___
 
  * Release Plan 
