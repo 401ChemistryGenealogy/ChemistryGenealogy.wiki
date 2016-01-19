@@ -127,10 +127,29 @@ reason: There are a plethora of examples and a number of books written about thi
 
 [free ebook](http://fastandfluid.com/publicdownloads/AngularJSIn60MinutesIsh_DanWahlin_May2013.pdf)
 
+[JSFiddle type tutorial](http://www.learn-angular.org/)
+
+[microsoft video tutorials](https://mva.microsoft.com/en-us/training-courses/introduction-to-angularjs-8682?l=qJ8KNLH1_1804984382)
+
 ---
 
 ### django_resources
 
+__note__: many of these resources focus on server-side rendering we're doing client-side rendering, ie, our application is in our browser, so there is no server side view or model (or controller?).
+
+[free book from Django creators](http://www.djangobook.com/en/2.0/index.html)
+
+[online course -- seems somewhat involved](http://gettingstartedwithdjango.com/)
+
+[online course](https://www.pluralsight.com/courses/django-fundamentals)
+
 ---
 
 ### mysql_resources
+
+[reference manual](http://dev.mysql.com/doc/refman/5.7/en/)
+
+[simple refresher course](http://www.sqlcourse.com/)
+
+[full text search -- requirment 5?](http://dev.mysql.com/doc/refman/5.7/en/fulltext-search.html)
+
