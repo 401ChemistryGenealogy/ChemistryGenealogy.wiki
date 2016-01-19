@@ -30,3 +30,16 @@ ___
 
    reason: discussed architectural concerns with TA and researched the aforementioned views. 
 ___
+
+# Ji Hwan Kim
+
+ * Functional Requirement 5 : Search
+
+    * reason: I want to work on the back-end module, also I have written search module before so this will not be totally new to me.
+
+___
+
+ * Technology choices and pointers
+    
+    * reason: I have some background from CMPUT 291, and CMPUT 391. I have written some search module before.
+___
