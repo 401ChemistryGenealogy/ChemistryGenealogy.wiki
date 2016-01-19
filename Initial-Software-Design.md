@@ -1,6 +1,6 @@
 ### deployment 
 
-As covered in the (tech choice)[https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Technology-choices-(and-pointers)] we will be deploying a 3-tiered system. All the non-client systems are deployed to the same virtual machine. 
+As covered in the [tech choice](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Technology-choices-(and-pointers)) we will be deploying a 3-tiered system. All the non-client systems are deployed to the same virtual machine. 
 
 ![](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/deployment.jpeg)
 
