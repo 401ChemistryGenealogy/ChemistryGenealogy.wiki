@@ -1,3 +1,15 @@
+
+# Daniel Shin
+
+ * Functional Requirement 2: E2. Importing information on scientists and research publications (papers and theses) in 
+     standard formats (dbpedia, bibtex, pubmed)
+     reason: 
+ ___
+
+ * Release Plan 
+ ___
+
+
 # Steven Myers
 
  * Functional Requirement 6: Interactive visualization and exploration 
