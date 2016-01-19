@@ -39,7 +39,7 @@ ___
 
 ___
 
- * Technology choices and pointers
+ * User Storyboard
     
-    * reason: I have some background from CMPUT 291, and CMPUT 391. I have written some search module before.
+    * reason:
 ___
