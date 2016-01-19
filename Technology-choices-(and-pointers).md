@@ -8,15 +8,6 @@ ___quick overview___: we're going to use an Angular-Django-MySQL stack.
 
 # application_tech
 
-This is an over view of the general technologies chosen for the application.
-
-The application will be a 3-tier web application. A 3-tier application typically exposes a GUI application to the end-user that acts as a client to a server that consists of business and database manipulation logic. This makes up the first and second tier. The third tier is the database. 
-
-![](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/three-tier.jpeg)
-
-Note: the pc-towers in the diagram do not denote different machines, but only different programs, ie, the backend, frontend and database servers can all be on the same physical device or cloud instance. 
----
-
 ### Tier 1
 
 Our GUI application is a client side browser application. We will be utilizing the [Angular JS 1](https://angularjs.org/) framework. This choice was made primarily because Angular 1 has a proven history and a large community, because of this large community and the implied widespread use we expect that many solutions to technical problems can be solved simply by searching Google. [Angular resources](#angular_resources)
