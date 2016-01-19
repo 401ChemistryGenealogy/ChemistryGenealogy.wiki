@@ -106,9 +106,9 @@ ___
 
 requirement: 5. Search
 
-technology: We will use the (Django ORM)[http://tutorial.djangogirls.org/en/django_orm/index.html] to search the database. 
+technology: We will use the [Django ORM](http://tutorial.djangogirls.org/en/django_orm/index.html) perhaps combined with some hand written SQL to search the database. 
 
-reason: Using the ORM we might be able to circumvent writing cumbersome SQL by hand. 
+reason: Using the ORM we might be able to circumvent writing cumbersome SQL by hand, but we might need a more fine-grained search, so in that case we'll implement our own SQL. 
 
 ___
 
