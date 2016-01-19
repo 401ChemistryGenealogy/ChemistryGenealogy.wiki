@@ -12,6 +12,7 @@ The application will be a 3-tier web application. A 3-tier application typically
 
 ![](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/three-tier.jpeg)
 
+Note: the pc-towers in the diagram do not denote different machines, but only different programs, ie, the backend, frontend and database servers can all be on the same physical device or cloud instance. 
 ---
 
 ### Tier 1
@@ -26,14 +27,13 @@ In order to separate the concerns of the back and front ends we will deploy two 
 
 The frontend server will be a [node.js](https://nodejs.org/en/) application using the [express](http://expressjs.com/) framework. We will also contain a javascript [build tool](http://walkercoderanger.com/blog/2015/06/state-of-js-build-tools-2015/) that will allow us to [minify](https://developers.google.com/speed/docs/insights/MinifyResources?hl=en) our static resources. Furthermore, the frontend server will use [gzip](http://inspiredjw.com/do-not-forget-to-use-gzip-for-express/) to further minimize the payload. 
 
-
+<!--
 .v1
 
 Our backend server will be a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Ruby on Rails](http://rubyonrails.org/) (RoR) app. Like angular RoR has a proven track record of success with a very large and active community, and so we can again expect to find many online tutorials and various resources. RoR also has a reputation for being relatively easy to pick up and for fast prototyping. With the [latest version] (http://weblog.rubyonrails.org/releases/) there is the addition of a API mode. Using this mode we can limit the scope of the RoR app to performing RESTful services. The API mode is an integration of the [rails-api](https://github.com/rails-api/rails-api) project which has a history reaching back at least 4 years, so the maturity of this feature is present. [RoR resources](#ror_resources) 
+-->
 
-.v2
-
-Our backend server will be a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Python Django](https://www.djangoproject.com/) app.  Like angular django has a proven track record of success with a very large and active community, and so we can again expect to find many online tutorials and various resources. Django also has a reputation for being relatively easy to pick up and for fast prototyping. 
+Our backend server will be a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Python Django](https://www.djangoproject.com/) app.  Like angular django has a proven track record of success with a very large and active community, and so we can again expect to find many online tutorials and various resources. Django also has a reputation for being relatively easy to pick up and for fast prototyping.[django resources](#django_resources)
 
 ---
 
@@ -47,9 +47,19 @@ The database layer will be an [MySql server](https://www.mysql.com/). Again the 
 
 These are choices for technologies required to implement specific requirements of the system.
 
+### authentication
+
+requirement: 1. Registration and login
+
+technology: Django has [authentication](https://docs.djangoproject.com/en/1.9/topics/auth/) built in and we'll just roll a simple angular password service for the front end. 
+
+reason: It's much more efficient to use pre-built components of a framework than it is to build the component yourself. 
+
+___
+
 ### importing dbpedia 
 
-requirement: 2. 2. Importing information on scientists and research publications (papers and theses) in standard formats (dbpedia, bibtex, pubmed)
+requirement: 2. Importing information on scientists and research publications (papers and theses) in standard formats (dbpedia, bibtex, pubmed)
 
 technology: 
 > [SPARQL](https://en.wikipedia.org/wiki/SPARQL) [dbpedia example](https://en.wikipedia.org/wiki/DBpedia#Examples)
@@ -60,10 +70,19 @@ technology:
 
 ___
 
+### editing data
 
+requirement: 3. Editing/curating information about scientists, relations between scientists (supervised, studied with, collaborated on, …), ideas, …
+
+technology: Angular.js and d3.js will be employed in order to make editing relationships between these types of properties editable, and these changes will be pushed to the server. The technology is difficult to describe because we have to build it first. 
+
+reason: There is no pre-built library that offers such specific functionality. 
+
+___
+ 
 ### audit trail
+<!--
 
-.v1
 
 requirement: 4. Maintaining an audit trail of edits
 
@@ -71,24 +90,33 @@ choice: [paper trail](https://github.com/airblade/paper_trail)
 description: "Track changes to your models, for auditing or versioning. See how a model looked at any stage in its lifecycle, revert it to any version, or restore it after it has been destroyed."
 
 reason: This project is under active development, has thorough documentation and 3755 stars on GitHub. 
-
-.v2
+-->
 
 requirement: 4. Maintaining an audit trail of edits
 
 
-choice: [django-reversion](https://github.com/etianen/django-reversion)
+technology: [django-reversion](https://github.com/etianen/django-reversion)
 description: "django-reversion is an extension to the Django web framework that provides comprehensive version control facilities."
 
 reason: This project has the most stars out of the similar projects in GitHub. 
 
----
+___
+
+### search 
+
+requirement: 5. Search
+
+technology: We will use the (Django ORM)[http://tutorial.djangogirls.org/en/django_orm/index.html] to search the database. 
+
+reason: Using the ORM we might be able to circumvent writing cumbersome SQL by hand. 
+
+___
 
 ### visualizations 
 
 requirement: 6. Interactive visualization and exploration (how are A and B related? What ideas contributed to idea X?) 
 
-choice: [D3.js](https://github.com/mbostock/d3) is a JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3 emphasizes web standards and combines powerful visualization components with a data-driven approach to DOM manipulation, giving you the full capabilities of modern browsers without tying yourself to a proprietary framework.
+technology: [D3.js](https://github.com/mbostock/d3) is a JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3 emphasizes web standards and combines powerful visualization components with a data-driven approach to DOM manipulation, giving you the full capabilities of modern browsers without tying yourself to a proprietary framework.
 
 reason: There are a plethora of examples and a number of books written about this library. Also the GitHub repository has 45k+ stars. 
 
@@ -101,7 +129,7 @@ reason: There are a plethora of examples and a number of books written about thi
 
 ---
 
-### ror_resources
+### django_resources
 
 ---
 
