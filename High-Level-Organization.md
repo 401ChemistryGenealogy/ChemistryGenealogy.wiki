@@ -44,3 +44,15 @@ ___
     * reason: I'm very familiar with User Storyboard from the past experience with CMPUT 301
 
 ___
+
+# Theresa Ngo
+
+ * Functional Requirement 1: Registration and Login
+
+    * Reason:
+
+  ___
+
+ * Use Case Diagrams
+
+    * Reason: I have some experience with use case diagrams from CMPUT 301.
