@@ -41,5 +41,5 @@ ___
 
  * User Storyboard
     
-    * reason:
+    * reason: I'm very familiar with User Storyboard from the past experience with CMPUT 301
 ___
