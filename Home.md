@@ -2,7 +2,7 @@
 
 [Technology Choices and Pointers](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Technology-choices-(and-pointers))
 
-[High­level Team Organization (who is doing what and why)](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/High-Level-Organization) 
+[High­level Team Organization](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/High-Level-Organization) 
 
 [Initial Software Design](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Initial-Software-Design)
 
