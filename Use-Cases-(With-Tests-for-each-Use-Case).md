@@ -1,28 +1,51 @@
 ### 1: Log into website.
+
 Use Case Name	Log into website.
+
 Participating Actors	Users.
+
 Goal	Obtain logged in status on website on registered account.
+
 Trigger	User desires to be logged into website.
+
 Precondition	User is not logged into the website.
+
 Postcondition	User is logged into the website.
 
-Basic Flow: 
+
+##Basic Flow: 
+
 1	Website Prompts for username and password entry.
+
 2	User enters in their username and password.
+
 3	User submits username + password.
+
 4	System creates a new user with the given username + password.
+
 5	User is logged into the website as the account they just registered.
 
-Exceptions:
+
+##Exceptions:
+
 2	Username is already in use
+
 2.1	System displays a notification to the user informing them that the username is already taken.
+
 2.2	System returns to step 1.
+
 3	Special Character Filtration (Such as various ASCII symbols)
+
 3.1 	System displays a notification to the user stating that special characters are not allowed.
+
 3.2	System returns to step 1.
+
 3	Explicative Filtration.
-3.1	System displays a notification to the user stating that a explicative word is not allowed.
+
+3.1	System displays a notification to the user stating that a explicative word is not allowed
+.
 3.2	System returns to step 1.
+
 
 Tests:
 1	Upon arriving at the login screen, confirm that the prompt is displayed.
