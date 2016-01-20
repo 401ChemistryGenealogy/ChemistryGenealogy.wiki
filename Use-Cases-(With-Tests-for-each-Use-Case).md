@@ -1,6 +1,6 @@
 If you desire to download these we have uploaded a docx file with all Use Cases here: https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/Use%20Cases.docx
 
-### 1: Log into website.
+#### 1: Log into website.
 
 Use Case Name	Log into website.
 
@@ -15,7 +15,7 @@ Precondition	User is not logged into the website.
 Postcondition	User is logged into the website.
 
 
-##Basic Flow: 
+###Basic Flow: 
 
 1	Website Prompts for username and password entry.
 
@@ -28,7 +28,7 @@ Postcondition	User is logged into the website.
 5	User is logged into the website as the account they just registered.
 
 
-##Exceptions:
+###Exceptions:
 
 2	Username is already in use
 
@@ -49,38 +49,61 @@ Postcondition	User is logged into the website.
 3.2	System returns to step 1.
 
 
-Tests:
+###Tests:
 1	Upon arriving at the login screen, confirm that the prompt is displayed.
+
 2	Test that the user can input text in (1) username field (2) password field.
+
 3	Test that the user can successfully submit their username and password to the System.
+
 4	Test that the database (1) makes a new user (2) that the new user has the username/password combo that the User submitted (3) that this account CAN be accessed with the username/password combo tied to it.
+
 5	Test that the User is automatically logged into their account after this process.
 
  
 
-2: Register for website.
+####2: Register for website.
+
 Use Case Name	Register for website.
+
 Participating Actors	Users.
+
 Goal	Obtain a new personal account for this particular user.
+
 Trigger	User wants to be able to log in and have an account on the website.
+
 Precondition	User does not have an account. (Or desires a new one.)
+
 Postcondition	User creates a brand new account with given credentials on the website.
 
-Flow:
+
+###Flow:
+
 1	System Prompts for username and password entry.
+
 2	User supplies the username and password.
+
 3	User confirms submission.
+
 4	System logs in the User with the credentials provided.
 
-Exceptions:
+
+###Exceptions:
 3	Incorrect username / password combination.
+
 3.1	System displays a notification to the user stating that they entered incorrect username/pass.
+
 3.2	System returns to step 1.
 
-Tests:
+
+###Tests:
+
 1	Test that the System displays the prompt for username/password entry.
+
 2	Test that the User can input their username and password.
+
 3	Test that the User can submit their entered username and password combo to the System.
+
 4	Test that the System successfully logs in the user with the supplied credentials.
 
 
@@ -90,96 +113,169 @@ Tests:
 
 
  
-3: Look up Privacy Information.
+####3: Look up Privacy Information.
+
 Use Case Name	Look up Privacy Information.
+
 Participating Actors	Users.
+
 Goal	Discover privacy information about the website.
+
 Trigger	User desires to know about privacy on the website.
+
 Precondition	User doesn’t (or they might) know privacy on this website.
+
 Postcondition	User reads and is informed of the privacy measures on the website.
 
-Flow:
+
+###Flow:
+
 1	User navigates to the part of the page regarding privacy information
+
 2	User clicks the button dealing with privacy information.
+
 3	System takes the User to the Website Page regarding Privacy Information.
 
-Exceptions:
+
+###Exceptions:
+
 2	User is not connected to the internet.
+
 2.1	System displays a notification that the User is not connected to the internet.
+
 2.2	System returns to the original page where the user clicked the link (No change).
 
-Tests:
+
+###Tests:
+
 1	Test that the User actually has a method to navigate to the Privacy Info Page.
+
 2	Test that the link to navigate to the Privacy Info Page actually successfully works.
+
 3	Test that the assumption that the User arrives on the Privacy Info Page is accurate.
+
 	Exception Testing
+
 2.1	Test that when a User has no internet that a notification is displayed if they attempt to navigate.
+
 2.2	Test that when they are notified (as above) that their page doesn’t just vanish or cause an error.
 
+
  
-4: Look up Terms of Use Information.
+####4: Look up Terms of Use Information.
+
 Use Case Name	Look up Terms of Use Information.
+
 Participating Actors	Users.
+
 Goal	Discover Terms of Use Information for the website.
+
 Trigger	User desires to know about the Terms of Use for this website.
+
 Precondition	User doesn’t (they might though) know the TOU of the website.
+
 Postcondition	User reads and is informed of the TOU of the website.
 
-Flow:
+
+###Flow:
+
 1	User navigates to the part of the page regarding Terms of Use information.
+
 2	User clicks the button dealing with Terms of Use information.
+
 3	System takes the User to the Website Page regarding Terms of Use Information.
 
-Exception:
+
+###Exception:
+
 2	User is not connected to the internet.
+
 2.1	System displays a notification that the User is not connected to the internet.
+
 2.2	System returns to the original page where the user clicked the link (No change).
 
-Tests:
+
+###Tests:
+
 1	Test that the User actually has a method to navigate to the Privacy Info Page.
+
 2	Test that the link to navigate to the Privacy Info Page actually successfully works.
+
 3	Test that the assumption that the User arrives on the Privacy Info Page is accurate.
+
 	Exception Testing
+
 2.1	Test that when a User has no internet that a notification is displayed if they attempt to navigate.
+
 2.2	Test that when they are notified (as above) that their page doesn’t just vanish or cause an error.
 
+
  
-5: Get in Contact with the Webpage Admins/ Contact Information.
+####5: Get in Contact with the Webpage Admins/ Contact Information.
+
 Use Case Name	Get in Contact With the Webpage Admins/ Contact Information.
+
 Participating Actors	Users.
+
 Goal	Obtain Contact Information.
+
 Trigger	User desires to get contact information (for whatever reason).
+
 Precondition	User doesn’t know contact information.
+
 Postcondition	User knows contact information.
 
-Flow:
+
+###Flow:
+
 1	User navigates to the part of the page regarding Contact Information.
+
 2	User clicks the button dealing with Contact Information.
+
 3	System takes the User to the Website Page regarding Contact Information.
 
-Exceptions:
+
+###Exceptions:
+
 2	User is not connected to the internet.
+
 2.1	System displays a notification that the User is not connected to the internet.
+
 2.2	System returns to the original page where the user clicked the link (No change).
 
-Tests:
+
+###Tests:
+
 1	Test to see if the user is given a method to navigate to the page of Contact Information.
+
 2	Test that the method to navigate to the Contact Information page is functional.
+
 3	Test to see, that upon click, that the User is successfully taken to Contact Information webpage.
 
 
+
  
-6: Visualization.	
+####6: Visualization.	
+
 Use Case Name	Visualization.
+
 Participating Actors	Users.
+
 Goal	Display a fantastic visual representation of the database data.
+
 Trigger	User desires to see a visual representation of the website’s data.
+
 Precondition	The user doesn’t see a visual representation of the data.
+
 Postcondition	The user now sees a visual representation of the data.
 
-Flow:
+
+###Flow:
+
 1	User clicks to the visualization page.
+
 2	System displays the visualization page and all search options. 
+
 
 Exception:
 2	User is not connected to the internet.
