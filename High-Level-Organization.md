@@ -42,6 +42,20 @@ ___
 
  ___
 
+# Cole Evans
+
+ * Functional Requirement 4: Maintaining an Audit Trail of Edits
+
+    * Reason: Gives me a fantastic opportunity to interact with design patterns, backend work and a touch of frontend. 
+
+  ___
+
+ * Use Cases, Tests, Wireframes, Slack
+
+    * Reason: I wanted to get more experience with writing Use Cases, felt inspired to do wireframes when I looked up some web pages, and I set up Slack as I had amazing experiences with it before.
+
+___
+
 # Ji Hwan Kim
 
  * Functional Requirement 5 : Search
