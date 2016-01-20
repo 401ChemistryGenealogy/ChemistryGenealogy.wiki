@@ -56,3 +56,16 @@ ___
  * Use Case Diagrams
 
     * Reason: I have some experience with use case diagrams from CMPUT 301.
+___
+
+# Connor Sheremeta
+
+ * Functional Requirement 2: Importing information on scientists and research publications 
+
+    * Reason: I have experience in extracting information from sources using various techniques.
+
+  ___
+
+ * Coarse­ grained project plan
+
+    * Reason: I am interested in the planning and scheduling of our project
