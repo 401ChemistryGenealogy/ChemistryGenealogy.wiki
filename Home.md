@@ -10,6 +10,8 @@
 
 [Use Case Diagrams] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Use-Case-Diagrams)
 
+[Project Schedule] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Project-Schedule-(GANTT))
+
 [Visualization Concepts] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Visualization-Concepts)
 
 ## Appendix
