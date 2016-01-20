@@ -127,6 +127,8 @@ reason: There are a plethora of examples and a number of books written about thi
 
 [microsoft video tutorials](https://mva.microsoft.com/en-us/training-courses/introduction-to-angularjs-8682?l=qJ8KNLH1_1804984382)
 
+[AngularJS YouTube channel](https://www.youtube.com/channel/UCbn1OgGei-DV7aSRo_HaAiw)
+
 ---
 
 ### django_resources
