@@ -30,6 +30,8 @@ ___
  * Functional Requirement 3: Editing/curating information about scientists, relations between scientists 
      (supervised, studied with, collaborated on, …), ideas, …
 
+ ___
+
     * Reason: I have some experience on editing pages and I am also interested in working at the front end UI for the project. I'd also like to help with the visualization of the project
  ___
 
