@@ -1,4 +1,6 @@
-### 1: Log into website.
+If you desire to download these we have uploaded a docx file with all Use Cases here: https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/Use%20Cases.docx
+
+ ### 1: Log into website.
 
 Use Case Name	Log into website.
 
