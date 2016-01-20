@@ -64,6 +64,8 @@ technology:
 
 > [pubmed](https://nsaunders.wordpress.com/2010/09/29/pubmed-searching-experiments-in-javascript/)
 
+> [pubmed example xml](http://www.ncbi.nlm.nih.gov/books/NBK3828/#publisherhelp.Example_of_a_Standard_XML)
+
 ___
 
 ### editing data
