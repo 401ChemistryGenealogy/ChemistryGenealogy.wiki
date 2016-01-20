@@ -1,4 +1,4 @@
-1: Log into website.
+### 1: Log into website.
 Use Case Name	Log into website.
 Participating Actors	Users.
 Goal	Obtain logged in status on website on registered account.
