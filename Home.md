@@ -1,9 +1,19 @@
-[meeting logs](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Meeting-Log)
+## Sprint 1
 
-# Sprint 1
+[Technology Choices and Pointers](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Technology-choices-(and-pointers))
 
-[Technology choices and pointers](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Technology-choices-(and-pointers))
+[High­level Team Organization (who is doing what and why)](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/High-Level-Organization) 
 
-[High­level team organization (who is doing what and why)](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/High-Level-Organization) 
+[Initial Software Design](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Initial-Software-Design)
 
-[initial software design](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Initial-Software-Design)
+[Use Cases] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Use-Cases-(With-Tests-for-each-Use-Case))
+
+[Use Case Diagrams] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Use-Case-Diagrams)
+
+[Visualization Concepts] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Visualization-Concepts)
+
+## Appendix
+
+[Meeting Logs](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Meeting-Log)
+
+[Licenses](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Licenses)
