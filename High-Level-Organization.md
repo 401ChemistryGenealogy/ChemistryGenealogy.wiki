@@ -46,7 +46,7 @@ ___
 
  * Functional Requirement 4: Maintaining an Audit Trail of Edits
 
-    * Reason: Gives me a fantastic opportunity to interact with design patterns, backend work and a touch of frontend. 
+    * Reason: Gives me a fantastic opportunity to interact with design patterns, backend work and a fair bit of frontend. A complete and great experience lies ahead! 
 
   ___
 
