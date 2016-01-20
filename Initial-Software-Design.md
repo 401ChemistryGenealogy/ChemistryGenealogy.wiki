@@ -20,3 +20,4 @@ Once git is installed in the virtual machine we'll be able to simply `git clone`
 
 ### component 
 
+![](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/component_diagram.jpeg)
