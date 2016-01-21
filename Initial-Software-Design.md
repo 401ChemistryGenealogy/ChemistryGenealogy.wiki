@@ -18,8 +18,18 @@ Once git is installed in the virtual machine we'll be able to simply `git clone`
 
 ![](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/git.jpeg)
 
-### component 
+### component diagram
 
 ![](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/component_diagram.jpeg)
 
 [full screen](https://raw.githubusercontent.com/401ChemistryGenealogy/ChemistryGenealogy/master/img/component_diagram.jpeg)
+
+___
+
+___notes___:
+
+1. The frontend -- Angular -- application will interface with the backend using an injectable data service. Because, this dependency is injectable testing will be far easier due to mockability. Also we can develop the frontend without relying on progress on the backend. 
+
+2. There are no views in the Django backend. Views are rendered client side. 
+
+3. The `ref_model` component refers to an abstract model that can be sub classed into a person, lab or paper. 
