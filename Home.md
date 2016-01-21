@@ -14,6 +14,8 @@
 
 [Visualization Concepts] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Visualization-Concepts)
 
+[User Storyboard] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/User-Storyboard)
+
 ## Appendix
 
 [Meeting Logs](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Meeting-Log)
