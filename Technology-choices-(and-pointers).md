@@ -153,3 +153,12 @@ __note__: many of these resources focus on server-side rendering we're doing cli
 
 [full text search -- requirment 5?](http://dev.mysql.com/doc/refman/5.7/en/fulltext-search.html)
 
+---
+
+### HTML/CSS resources
+
+[crash course on layouts CSS](http://learnlayout.com/)
+
+[CSS selectors](https://flukeout.github.io/)
+
+[flexbox CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes)
