@@ -168,3 +168,5 @@ __note__: many of these resources focus on server-side rendering we're doing cli
 [CSS selectors](https://flukeout.github.io/)
 
 [flexbox CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes)
+
+[rendering tips](https://www.youtube.com/watch?v=RQQNNP8tFro&list=PLnSlQXMofLTpUvNL56creElSfafCYZCxt&index=2)
