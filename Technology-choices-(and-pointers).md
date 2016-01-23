@@ -135,6 +135,8 @@ reason: There are a plethora of examples and a number of books written about thi
 
 [The companion suite(s) to the AngularJS framework](https://angular-ui.github.io/)
 
+[ember data for angular](https://github.com/js-data/js-data-angular)
+
 ---
 
 ### django_resources
