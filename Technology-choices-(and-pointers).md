@@ -143,6 +143,10 @@ __note__: many of these resources focus on server-side rendering we're doing cli
 
 [online course](https://www.pluralsight.com/courses/django-fundamentals)
 
+[Angular Material - reusable material design elements](https://material.angularjs.org/latest/)
+
+[The companion suite(s) to the AngularJS framework](https://angular-ui.github.io/)
+
 ---
 
 ### mysql_resources
