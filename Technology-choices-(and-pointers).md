@@ -131,6 +131,10 @@ reason: There are a plethora of examples and a number of books written about thi
 
 [AngularJS YouTube channel](https://www.youtube.com/channel/UCbn1OgGei-DV7aSRo_HaAiw)
 
+[Angular Material - reusable material design elements](https://material.angularjs.org/latest/)
+
+[The companion suite(s) to the AngularJS framework](https://angular-ui.github.io/)
+
 ---
 
 ### django_resources
@@ -142,10 +146,6 @@ __note__: many of these resources focus on server-side rendering we're doing cli
 [online course -- seems somewhat involved](http://gettingstartedwithdjango.com/)
 
 [online course](https://www.pluralsight.com/courses/django-fundamentals)
-
-[Angular Material - reusable material design elements](https://material.angularjs.org/latest/)
-
-[The companion suite(s) to the AngularJS framework](https://angular-ui.github.io/)
 
 ---
 
