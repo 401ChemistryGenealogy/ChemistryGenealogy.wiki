@@ -139,6 +139,8 @@ reason: There are a plethora of examples and a number of books written about thi
 
 [ember data for angular](https://github.com/js-data/js-data-angular)
 
+[ui-router example](https://github.com/angular-ui/ui-router/tree/master/sample)
+
 ---
 
 ### django_resources
