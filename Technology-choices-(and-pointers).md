@@ -22,6 +22,8 @@ In order to separate the concerns of the back and front ends we will deploy two 
 
 The frontend server will be a [node.js](https://nodejs.org/en/) application using the [express](http://expressjs.com/) framework. We will also use a javascript [build tool](http://walkercoderanger.com/blog/2015/06/state-of-js-build-tools-2015/) that will allow us to [minify](https://developers.google.com/speed/docs/insights/MinifyResources?hl=en) our static resources -- including our Angular application. Furthermore, the frontend server will use [gzip](http://inspiredjw.com/do-not-forget-to-use-gzip-for-express/) to further compress the payload. To be clear, the point of the frontend server is to serve the [Single Page Application](http://singlepageappbook.com/goal.html) along with other static resources (CSS, images, etc) to the user.  
 
+Aside: [point to consider](http://stackoverflow.com/questions/9967887/node-js-itself-or-nginx-frontend-for-serving-static-files)
+
 <!--
 .v1
 
