@@ -21,3 +21,15 @@
 |Participants|Cole, Connor, Daniel, Ji Hwan, Steve, Theresa|
 |Minutes|5 hours|
 |Agenda|Meeting with the professor and TA<li>Clarified on some questions concerning importing and repository use.</li><li>Discussion on using use cases and user stories.</li>|
+
+|Date|January 22, 2016|
+|Formality|Formal|
+|Participants|Cole, Connor, Daniel, Steve, Theresa|
+|Minutes|2 hours|
+|Agenda|Meeting with the TA<li>General feedback on sprint 1.</li><li>Clarifications on sprint 2 rubric.</li><li>Further discussion on technologies to use.</li>|
+
+|Date|January 29, 2016|
+|Formality|Formal|
+|Participants|Cole, Connor, Daniel, Ji Hwan, Steve, Theresa|
+|Minutes|2 hours|
+|Agenda|Meeting with the TA<li>Finalized technologies to use.</li><li>Decided on a plan for the upcoming weeks.</li>|
