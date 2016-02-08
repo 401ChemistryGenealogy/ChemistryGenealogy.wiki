@@ -33,3 +33,9 @@
 |Participants|Cole, Connor, Daniel, Ji Hwan, Steve, Theresa|
 |Minutes|2 hours|
 |Agenda|Meeting with the TA<li>Finalized technologies to use.</li><li>Decided on a plan for the upcoming weeks.</li>|
+
+|Date|February 5, 2016|
+|Formality|Formal|
+|Participants|Cole, Connor, Daniel, Ji Hwan, Steve, Theresa|
+|Minutes|2 hours|
+|Agenda|Meeting with the professor and TA<li>Update on project progress.</li><li>Discussed how to proceed for next week.</li>|
