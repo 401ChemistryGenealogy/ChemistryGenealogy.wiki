@@ -38,3 +38,5 @@ https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Initial-Softwar
 * worked on the start of the [frontend]  (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/tree/master/frontend) -- sole contributor to frontend code at this point ___Feb 10th 1:31 pm___.
 
 * developed the frontend authentication logic 
+
+* working on backend token authentication 
