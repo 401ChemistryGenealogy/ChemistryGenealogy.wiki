@@ -19,4 +19,4 @@
 * Created a form of questions to ask the client
 
 #####February 6, 2016 - February 12, 2016
-* 
+* Initialized and worked a bit on the backend
