@@ -40,3 +40,6 @@ https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Initial-Softwar
 * developed the frontend authentication logic 
 
 * working on backend token authentication 
+
+* got the frontend to request and store an authentication token from the backend 
+
