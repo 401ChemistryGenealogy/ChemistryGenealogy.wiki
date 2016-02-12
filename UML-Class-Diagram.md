@@ -1,0 +1,1 @@
+![](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/uml_class_diagram_v1.jpg)
