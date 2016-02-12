@@ -20,3 +20,5 @@
 
 #####February 6, 2016 - February 12, 2016
 * Initialized and worked a bit on the backend
+* Worked a bit on the footer on the frontend
+* Updated the GANTT chart
