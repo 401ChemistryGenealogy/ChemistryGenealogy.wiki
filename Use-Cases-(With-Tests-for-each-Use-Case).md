@@ -1,4 +1,8 @@
-If you would like to download these cases, we have uploaded a docx file with all of the Use Cases here: https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/Use%20Cases.docx
+If you would like to download these cases, we have uploaded a docx file with all of the Use Cases here: 
+
+(Outdated, please refer to points below.) 
+https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/Use%20Cases.docx
+(Outdated, please refer to points below.) 
 
 Note: With regards to tests there are going to be (1) acceptance tests and (2) unit tests. Unit tests will be denoted with a [u] immediately proceeding the test. Unless there is a [u] the test is an acceptance test.
 
@@ -87,7 +91,7 @@ Note: With regards to tests there are going to be (1) acceptance tests and (2) u
 |<b>Trigger</b>|User desires to see a visual representation of the website’s data.|
 |<b>Precondition</b>|The user doesn’t see a visual representation of the data.|
 |<b>Postcondition</b>|The user now sees a visual representation of the data.|
-|<b>Basic Flow</b>|<ol><li>User clicks to the visualization page.</li><li>System displays the visualization page and all search options. User has the information displayed for a particular node of the graph where visualizations like graph are represented by the node-vertex relationship, contributed relationships, etc are presented on the page for the node the user is on currently as well.</li></ol>|
+|<b>Basic Flow</b>|<ol><li>User clicks to the visualization page.</li><li>System displays the visualization page and all search options. </li><li>User has the information displayed for a particular node of the graph where visualizations like graph are represented by the node-vertex relationship, contributed relationships, etc are presented on the page for the node the user is on currently.</li></ol>|
 |<b>Exceptions</b>|&nbsp;&nbsp;2. User is not connected to the internet.<br>&emsp;&emsp;2.1. System displays a notification that the User is not connected to the internet.<br>&emsp;&emsp;2.2. System returns to the original page where the user clicked the link (No change).|
 |<b>Tests</b>|<ol><li>Test to see that there is an option to go to Visualize the data.</li><li>Test if the method can be interacted with by the User.</li><li>Test if the User is taken to the Visualization page.</li><li>Test if the Visualizations and search options are displayed.</li></ol>|
 
