@@ -1,1 +1,1 @@
-![](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/img/uml_class_diagram_v1.jpg)
+![](https://raw.githubusercontent.com/401ChemistryGenealogy/ChemistryGenealogy/master/doc/img/uml_class_diagram_v1.jpg)
