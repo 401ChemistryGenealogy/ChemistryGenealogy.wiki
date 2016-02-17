@@ -27,7 +27,7 @@ Note: With regards to tests, there are going to be (1) acceptance tests and (2) 
 |<b>Trigger</b>|User desires to be logged into the website.|
 |<b>Precondition</b>|User is not logged into the website.|
 |<b>Postcondition</b>|User is logged into the website.|
-|<b>Basic Flow</b>|<ol><li>System Prompts for email and password entry.</li><li>User supplies the email and password.</li><li>User confirms submission.</li><li>System logs in the User with the credentials provided.</li></ol>|
+|<b>Basic Flow</b>|<ol><li>System prompts for email and password entry.</li><li>User supplies the email and password.</li><li>User confirms submission.</li><li>System logs in the User with the credentials provided.</li></ol>|
 |<b>Exceptions</b>|&nbsp;&nbsp;3. Incorrect email and password combination.<br>&emsp;&emsp;3.1. System displays a notification to the user stating that they entered incorrect email or password.<br>&emsp;&emsp;3.2. System returns to step 1.|
 |<b>Tests</b>|<ol><li>Test that the System displays the prompt for email and password entry.</li><li>Test that the User can input their email and password.</li><li>Test that the User can submit their entered email and password combination to the System.</li><li>[u] Test that the System successfully logs in the user with the supplied credentials.</li></ol>|
 
