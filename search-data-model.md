@@ -10,7 +10,7 @@ This is the model for the searchable data.
 
 * institution.name
 
-* x.completed where x is a table in the search model -- need to be able build response to a notification/approval request quickly.
+* x.approved where x is a table in the search model -- need to be able build response to a notification/approval request quickly.
 
 
 ### routing
