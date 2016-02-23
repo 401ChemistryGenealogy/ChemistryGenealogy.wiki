@@ -1,3 +1,5 @@
+## [backend data model](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/data-model)
+
 ## Sprint 1
 
 [Technology Choices and Pointers](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Technology-choices-(and-pointers))
