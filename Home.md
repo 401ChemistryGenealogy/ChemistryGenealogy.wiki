@@ -1,5 +1,3 @@
-## [backend data model](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/data-model)
-
 ## Sprint 1
 
 [Technology Choices and Pointers](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Technology-choices-(and-pointers))
@@ -17,6 +15,14 @@
 [Visualization Concepts] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Visualization-Concepts)
 
 [User Storyboard] (https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/User-Storyboard)
+
+## documentation 
+
+[backend search](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Search-documentation)
+
+[autocomplete](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/auto-complete-documentation)
+
+[backend data model](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/data-model)
 
 ## Appendix
 
