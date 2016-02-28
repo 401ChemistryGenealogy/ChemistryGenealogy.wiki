@@ -96,3 +96,12 @@ _notice:_ the `%20` code in place of the space character.
 
 using `curl -X GET "localhost:3000/search?id=1"` will attain the same result. 
 
+# code 
+
+[class](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/app/lib/search.rb)
+
+[class tests](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/spec/lib/search_spec.rb) 
+
+[controller](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/app/controllers/search_controller.rb)
+
+[controller tests](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/spec/controllers/search_controller_spec.rb)
