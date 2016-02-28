@@ -75,3 +75,12 @@ curl -X GET "localhost:3000/auto_complete?name=to"
 }
 ```
 
+# code 
+
+[class](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/app/lib/auto_complete.rb)
+
+[class tests](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/spec/lib/auto_complete_spec.rb)
+
+[controller](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/app/controllers/auto_complete_controller.rb)
+
+[controller tests](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/spec/controllers/auto_complete_controller_spec.rb)
