@@ -98,6 +98,8 @@ using `curl -X GET "localhost:3000/search?id=1"` will attain the same result.
 
 # code 
 
+The query code in the `Search` class is not very efficient. If time permits, this should be looked at. I think these sources: [ [source1](http://tomdallimore.com/blog/includes-vs-joins-in-rails-when-and-where/), [scource 2](http://blog.bigbinary.com/2013/07/01/preload-vs-eager-load-vs-joins-vs-includes.html) ] could be looked at to create more efficient and idiomatic code. 
+
 [class](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/app/lib/search.rb)
 
 [class tests](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/spec/lib/search_spec.rb) 
