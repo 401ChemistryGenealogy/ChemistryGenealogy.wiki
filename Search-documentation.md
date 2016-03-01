@@ -6,22 +6,24 @@ The `/search` path accepts a query string with a `name` or `id` parameter and wi
 curl -X GET "localhost:3000/search?name=todd%20lowary"
 
 {  
+   "target":{  
+      "id":1,
+      "name":"todd lowary",
+      "position":"professor",
+      "institution_id":1
+   },
    "mentors":[  
       {  
-         "id":1,
-         "mentor_name":"david bundle",
-         "person_id":1,
-         "postdoc_id":1,
-         "mentor_id":4,
-         "approved":true
+         "id":4,
+         "name":"david bundle",
+         "position":"professor emeritus",
+         "institution_id":1
       },
       {  
-         "id":2,
-         "mentor_name":"morten meldel",
-         "person_id":1,
-         "postdoc_id":2,
-         "mentor_id":null,
-         "approved":true
+         "id":5,
+         "name":"moreten meldel",
+         "position":null,
+         "institution_id":null
       }
    ],
    "mentored":[  
@@ -29,52 +31,18 @@ curl -X GET "localhost:3000/search?name=todd%20lowary"
    ],
    "supervisors":[  
       {  
-         "id":1,
-         "supervisor_name":"ole hindsgaul",
-         "approved":true,
-         "degree_id":1,
-         "person_id":1,
-         "supervisor_id":3
+         "id":3,
+         "name":"ole hindsgaul",
+         "position":"professor emeritus",
+         "institution_id":1
       }
    ],
    "supervised":[  
       {  
          "id":2,
-         "supervisor_name":"todd lowary",
-         "approved":true,
-         "degree_id":2,
-         "person_id":2,
-         "supervisor_id":1
-      }
-   ],
-   "people":[  
-      {  
-         "id":1,
-         "name":"todd lowary",
-         "position":"professor",
-         "approved":true,
-         "institution_id":1
-      },
-      {  
-         "id":2,
          "name":"wei shi",
          "position":"assistant professor",
-         "approved":true,
          "institution_id":3
-      },
-      {  
-         "id":3,
-         "name":"ole hindsgaul",
-         "position":"professor emeritus",
-         "approved":true,
-         "institution_id":1
-      },
-      {  
-         "id":4,
-         "name":"david bundle",
-         "position":"professor emeritus",
-         "approved":true,
-         "institution_id":1
       }
    ],
    "institutions":[  
@@ -83,6 +51,7 @@ curl -X GET "localhost:3000/search?name=todd%20lowary"
          "name":"university of alberta",
          "approved":true
       },
+      null,
       {  
          "id":3,
          "name":"university of arkansas",
@@ -90,7 +59,6 @@ curl -X GET "localhost:3000/search?name=todd%20lowary"
       }
    ]
 }
-
 ```
 _notice:_ the `%20` code in place of the space character. 
 
