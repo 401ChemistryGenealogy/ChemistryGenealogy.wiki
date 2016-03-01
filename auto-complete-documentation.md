@@ -11,29 +11,61 @@ curl -X GET "localhost:3000/auto_complete?name="
          "id":1,
          "name":"todd lowary",
          "position":"professor",
-         "approved":true,
          "institution_id":1
       },
       {  
          "id":2,
          "name":"wei shi",
          "position":"assistant professor",
-         "approved":true,
          "institution_id":3
       },
       {  
          "id":3,
          "name":"ole hindsgaul",
          "position":"professor emeritus",
-         "approved":true,
          "institution_id":1
       },
       {  
          "id":4,
          "name":"david bundle",
          "position":"professor emeritus",
-         "approved":true,
          "institution_id":1
+      },
+      {  
+         "id":5,
+         "name":"moreten meldel",
+         "position":null,
+         "institution_id":null
+      },
+      {  
+         "id":6,
+         "name":"raymond lemieux",
+         "position":null,
+         "institution_id":null
+      },
+      {  
+         "id":7,
+         "name":"james baddiley",
+         "position":null,
+         "institution_id":null
+      },
+      {  
+         "id":8,
+         "name":"jun liu",
+         "position":null,
+         "institution_id":null
+      },
+      {  
+         "id":9,
+         "name":"clinton ballou",
+         "position":null,
+         "institution_id":null
+      },
+      {  
+         "id":10,
+         "name":"harold jennings",
+         "position":null,
+         "institution_id":null
       }
    ],
    "institutions":[  
@@ -46,7 +78,8 @@ curl -X GET "localhost:3000/auto_complete?name="
          "id":3,
          "name":"university of arkansas",
          "approved":true
-      }
+      },
+      null
    ]
 }
 ```
@@ -61,8 +94,13 @@ curl -X GET "localhost:3000/auto_complete?name=to"
          "id":1,
          "name":"todd lowary",
          "position":"professor",
-         "approved":true,
          "institution_id":1
+      },
+      {  
+         "id":9,
+         "name":"clinton ballou",
+         "position":null,
+         "institution_id":null
       }
    ],
    "institutions":[  
@@ -70,7 +108,8 @@ curl -X GET "localhost:3000/auto_complete?name=to"
          "id":1,
          "name":"university of alberta",
          "approved":true
-      }
+      },
+      null
    ]
 }
 ```
