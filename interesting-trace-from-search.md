@@ -23,7 +23,7 @@
               .where('supervisions.supervisor_id' => person_id).where('approved' => true)
 @persons.add(@supervised)
 
-# this code is not executed synchronously!
+# this code is not executed "proceduraly"!
 @persons.each do |p|
   p.each do |person|
     puts 'next line ran here'
@@ -50,6 +50,5 @@ next line ran here
 ```
 
 It's probably nothing too special...
-
 
 
