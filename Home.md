@@ -22,7 +22,9 @@
 
 [autocomplete](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/auto-complete-documentation)
 
-[backend data model](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/data-model)
+[backend data model _ER diagram_](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/data-model)
+
+[backend class model _UML diagram_](https://raw.githubusercontent.com/401ChemistryGenealogy/ChemistryGenealogy/master/doc/img/backend_uml.jpg)
 
 ## Appendix
 
