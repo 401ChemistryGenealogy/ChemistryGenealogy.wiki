@@ -48,14 +48,11 @@ curl -X GET "localhost:3000/search?name=todd%20lowary"
    "institutions":[  
       {  
          "id":1,
-         "name":"university of alberta",
-         "approved":true
+         "name":"university of alberta"
       },
-      null,
       {  
          "id":3,
-         "name":"university of arkansas",
-         "approved":true
+         "name":"university of arkansas"
       }
    ]
 }
