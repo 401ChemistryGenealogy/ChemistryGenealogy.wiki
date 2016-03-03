@@ -146,7 +146,37 @@ curl -X GET "localhost:3000/auto_complete?institution="
       }
    ]
 }
-```
+
+curl -X GET "localhost:3000/auto_complete?institution=un"
+
+{  
+   "institutions":[  
+      {  
+         "id":1,
+         "name":"university of alberta"
+      },
+      {  
+         "id":3,
+         "name":"university of arkansas"
+      },
+      {  
+         "id":4,
+         "name":"johns hopkins university"
+      },
+      {  
+         "id":5,
+         "name":"university of california, berkeley"
+      },
+      {  
+         "id":6,
+         "name":"nottingham university"
+      },
+      {  
+         "id":7,
+         "name":"national research council of canada"
+      }
+   ]
+}
 
 # code 
 
