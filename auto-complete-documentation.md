@@ -71,15 +71,12 @@ curl -X GET "localhost:3000/auto_complete?name="
    "institutions":[  
       {  
          "id":1,
-         "name":"university of alberta",
-         "approved":true
+         "name":"university of alberta"
       },
       {  
          "id":3,
-         "name":"university of arkansas",
-         "approved":true
-      },
-      null
+         "name":"university of arkansas"
+      }
    ]
 }
 ```
@@ -106,10 +103,47 @@ curl -X GET "localhost:3000/auto_complete?name=to"
    "institutions":[  
       {  
          "id":1,
-         "name":"university of alberta",
-         "approved":true
+         "name":"university of alberta"
+      }
+   ]
+}
+```
+
+We can also autocomplete institutions: 
+
+```
+curl -X GET "localhost:3000/auto_complete?institution="
+
+{  
+   "institutions":[  
+      {  
+         "id":1,
+         "name":"university of alberta"
       },
-      null
+      {  
+         "id":2,
+         "name":"carlsberg laboratory"
+      },
+      {  
+         "id":3,
+         "name":"university of arkansas"
+      },
+      {  
+         "id":4,
+         "name":"johns hopkins university"
+      },
+      {  
+         "id":5,
+         "name":"university of california, berkeley"
+      },
+      {  
+         "id":6,
+         "name":"nottingham university"
+      },
+      {  
+         "id":7,
+         "name":"national research council of canada"
+      }
    ]
 }
 ```
