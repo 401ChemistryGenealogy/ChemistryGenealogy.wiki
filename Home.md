@@ -18,13 +18,21 @@
 -->
 ## documentation 
 
-[backend search](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Search-documentation)
-
-[autocomplete](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/auto-complete-documentation)
+#### diagrams
 
 [backend data model _ER diagram_](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/data-model)
 
 [backend class model _UML diagram_](https://raw.githubusercontent.com/401ChemistryGenealogy/ChemistryGenealogy/master/doc/img/backend_uml.jpg)
+
+[model class model _UML diagram_](https://raw.githubusercontent.com/401ChemistryGenealogy/ChemistryGenealogy/master/doc/img/model_uml.jpg)
+
+___
+
+[backend search](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Search-documentation)
+
+[autocomplete](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/auto-complete-documentation)
+
+
 
 ## Appendix
 
