@@ -177,6 +177,7 @@ curl -X GET "localhost:3000/auto_complete?institution=un"
       }
    ]
 }
+```
 
 # code 
 
