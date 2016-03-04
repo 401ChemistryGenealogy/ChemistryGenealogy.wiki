@@ -38,6 +38,4 @@ ___
 
 ## Appendix
 
-[Meeting Logs](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Meeting-Log)
-
 [Licenses](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Licenses)
