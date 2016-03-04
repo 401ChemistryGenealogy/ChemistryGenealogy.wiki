@@ -24,15 +24,17 @@
 
 [backend class model _UML diagram_](https://raw.githubusercontent.com/401ChemistryGenealogy/ChemistryGenealogy/master/doc/img/backend_uml.jpg)
 
-[model class model _UML diagram_](https://raw.githubusercontent.com/401ChemistryGenealogy/ChemistryGenealogy/master/doc/img/model_uml.jpg)
+[backend model class model _UML diagram_](https://raw.githubusercontent.com/401ChemistryGenealogy/ChemistryGenealogy/master/doc/img/model_uml.jpg)
 
+[frontend class model _UML diagram_]
+(https://raw.githubusercontent.com/401ChemistryGenealogy/ChemistryGenealogy/master/doc/img/frontend_uml.jpg)
 ___
 
 [backend search](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Search-documentation)
 
 [autocomplete](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/auto-complete-documentation)
 
-
+[authentications](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Authentication-documentation)
 
 ## Appendix
 
