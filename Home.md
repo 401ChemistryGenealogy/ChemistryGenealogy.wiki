@@ -41,16 +41,3 @@ ___
 [Meeting Logs](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Meeting-Log)
 
 [Licenses](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Licenses)
-<!--
-[Cole Evans log](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/doc/log/Individual%20Log/cole_evans.md)
-
-[Connor Sheremeta log](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/doc/log/Individual%20Log/connor_sheremeta.md)
-
-[Daniel Shin log](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/doc/log/Individual%20Log/daniel_shin.md)
-
-[Ji Hwan Kim log](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/doc/log/Individual%20Log/ji_hwan_kim.md)
-
-[Steven Myers log](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/doc/log/Individual%20Log/steven_myers.md)
-
-[Theresa Ngo log](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/doc/log/Individual%20Log/theresa_ngo.md)
--->
