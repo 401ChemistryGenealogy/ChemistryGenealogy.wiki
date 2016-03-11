@@ -6,11 +6,15 @@ Here is the image for our current project schedule in a GANTT table format:
 
 Steven Myers is responsible for both front and back end search.
 
+Steven Myers is no longer responsible for data visualization.
+
+Steven Myers is not responsible for detail information. 
+
 Connor Sheremeta is not responsible for search.
 
 Daniel Shin is responsible for data visualization.
 
-Steven Myers is no longer responsible for search. 
+ 
 
 
 <!-- 
