@@ -11,7 +11,7 @@ Open rails console, then you can follow this example to see an information get c
 First create postdoc and degree array
 
 ```
-postdoc={start_year: "1975", end_year: "1978", institution: "University of Alberta", supervisor: "John Doe"}
+postdoc={pdStartYear: "1975", pdEndYear: "1978", pdInstitution: "University of Alberta", pdSupervisor: "John Doe"}
 postdoc_array = [postdoc]
 degree={year: "1978", type: "Doctorate", supervisor: "John Doe", institution: "University of Alberta"}
 degree_array = [degree]
