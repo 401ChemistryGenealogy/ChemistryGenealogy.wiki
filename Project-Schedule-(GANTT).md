@@ -8,7 +8,7 @@ Steven Myers is responsible for both front and back end search.
 
 Steven Myers is no longer responsible for data visualization.
 
-Steven Myers is not responsible for detail information. 
+Steven Myers and Cole Evans worked on detail information. 
 
 Connor Sheremeta is not responsible for search.
 
