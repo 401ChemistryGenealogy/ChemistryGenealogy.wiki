@@ -45,6 +45,12 @@ Frontend: In the frontend folder use the command node server.js
 ***NOTE: This will run the "main core" of tests, this will take an expected time of ~10 minutes to run through all of the tests.
 
 
+###What to expect
+Running the tests at 12:19AM on April 1st, 2016 (Yes, April Fool's day) yielded the following results:
+
+Finished in 504.376 seconds
+312 tests, 1252 assertions, 0 failures
+
 
 ###Known (bugs?) oddities with testing:
 
