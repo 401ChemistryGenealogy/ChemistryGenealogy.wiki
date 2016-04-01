@@ -13,14 +13,14 @@
 
 VERY CRITICAL: If you follow the main protractor installation guide you WILL NOT be able to use these tests. We're using a different version of protractor specific to our version of angular.
 
-#1: Install protractor globally: npm install -g protractor@2
+1: Install protractor globally: npm install -g protractor@2
 
 The protractor webpage however says this, THIS DOES NOT WORK: npm install -g protractor
 
 https://github.com/angular/protractor#compatibility
 
 
-#2: Obtain the webdriver manager: webdriver-manager update
+2: Obtain the webdriver manager: webdriver-manager update
 
 
 ####Now to run the tests:
@@ -36,13 +36,13 @@ Frontend: In the frontend folder use the command node server.js
 
 3: In the frontend/tests folder use the command: "protractor conf.js
 
-***NOTE: This will run the "main core" of tests, this does not include submit + edit tests as those tests have an extremely unique bug described below.
+***NOTE: This will run the "main core" of tests, this will take an expected time of ~10 minutes to run through all of the tests.
 
 
 
 ###Known (bugs?) oddities with testing:
 
-Sometimes (random 50% chance) there will be an issue with the tests that raises the following message (or something quite similar).
+Sometimes (random 50% chance) there will be an issue with the submit page tests that raises the following message (or something quite similar).
 
   1) Search Test functioning input of ditype
    Message:
