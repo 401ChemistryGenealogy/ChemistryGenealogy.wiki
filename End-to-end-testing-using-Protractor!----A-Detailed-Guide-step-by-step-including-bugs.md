@@ -4,7 +4,7 @@
 
  Always. Without doing this you will get an EXTREMELY LARGE number of failed tests. 
 
-How to reset the test database: Navigate to the backend folder, in there should be a shell script called ./cshellscript.sh", run this and wait for it. This will set up the test database with the expected data.
+How to reset the test database: Navigate to the backend folder, in there should be a shell script called ./cshellscript.sh"[note](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/End-to-end-testing-using-Protractor!----A-Detailed-Guide-step-by-step-including-bugs#note), run this and wait for it. This will set up the test database with the expected data.
 
 1: All tests were performed using the Chrome browser. I cannot guarantee that they will work on other browsers.
 
@@ -72,3 +72,13 @@ This is due to the fact that in the submit page there is a clickable dropdown bo
 
 
 Overall when these elements have errors they cause errors throughout the entire submit page testing (Which yes, is very concerning), despite the tests having had previously worked during creation.
+
+
+#note 
+
+note if that script fails, then try `./reloadDB.sh` you can view the differences in the scripts and make the appropriate decision: 
+
+[cshellscript.sh](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/cshellscript.sh)
+
+[reloadDB.sh]
+(https://github.com/401ChemistryGenealogy/ChemistryGenealogy/blob/master/backend/reloadDB.sh)
