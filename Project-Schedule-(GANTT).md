@@ -14,6 +14,8 @@ Connor Sheremeta is not responsible for search.
 
 Daniel Shin is responsible for data visualization.
 
+Connor Sheremeta is responsible for viewing audit trail.
+
  
 
 
