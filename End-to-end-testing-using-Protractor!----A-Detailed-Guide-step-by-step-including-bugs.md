@@ -11,6 +11,33 @@
 
 ###How to download, set up, and run the tests.
 
+VERY CRITICAL: If you follow the main protractor installation guide you WILL NOT be able to use these tests. We're using a different version of protractor specific to our version of angular.
+
+#1: Install protractor globally: npm install -g protractor@2
+
+The protractor webpage however says this, THIS DOES NOT WORK: npm install -g protractor
+
+https://github.com/angular/protractor#compatibility
+
+
+#2: Obtain the webdriver manager: webdriver-manager update
+
+
+####Now to run the tests:
+
+1: Ensure that you have the back end AND front end running. 
+
+Backend: In the backend folder use the command: "rails s"
+
+Frontend: In the frontend folder use the command node server.js
+
+2: Now make sure the webdriver is running using the command: "webdriver-manager start"
+
+
+3: In the frontend/tests folder use the command: "protractor conf.js
+
+***NOTE: This will run the "main core" of tests, this does not include submit + edit tests as those tests have an extremely unique bug described below.
+
 
 
 ###Known (bugs?) oddities with testing:
