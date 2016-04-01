@@ -1,4 +1,4 @@
-#Things before running tests:
+###Things before running tests:
 
 1: All tests were performed using the Chrome browser. I cannot guarantee that they will work on other browsers.
 
@@ -9,7 +9,11 @@
 4: Seemingly irrelevant details that may impact tests; tests were ran only on a 4k resolution.
 
 
-Known (bugs?) oddities with testing:
+###How to download, set up, and run the tests.
+
+
+
+###Known (bugs?) oddities with testing:
 
 Sometimes (random 50% chance) there will be an issue with the tests that raises the following message (or something quite similar).
 
