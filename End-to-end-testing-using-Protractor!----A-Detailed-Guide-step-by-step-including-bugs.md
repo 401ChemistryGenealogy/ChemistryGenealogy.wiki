@@ -1,5 +1,11 @@
 ###Things before running tests:
 
+#Always reset the test database.
+
+ Always. Without doing this you will get an EXTREMELY LARGE number of failed tests. 
+
+How to reset the test database: Navigate to the backend folder, in there should be a shell script called ./cshellscript.sh", run this and wait for it. This will set up the test database with the expected data.
+
 1: All tests were performed using the Chrome browser. I cannot guarantee that they will work on other browsers.
 
 2: The webpage MUST be in full screen mode, errors occur otherwise.
