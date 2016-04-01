@@ -112,13 +112,14 @@ Note: With regards to tests, there are going to be (1) acceptance tests and (2) 
 |---|---|
 |<b>Use Case Name</b>|View Audit Trail of Edits|
 |<b>Participating Actors</b>|Administrator|
-|<b>Goal</b>|Administrator can see the edits made to a person’s information.|
-|<b>Trigger</b>|Administrator would like to view edits made to a person’s page.|
-|<b>Precondition</b>|The person’s information exists in the system.|
+|<b>Goal</b>|Administrator can see the edits made to the information.|
+|<b>Trigger</b>|Administrator would like to view edits made|
+|<b>Precondition</b>|There exists edited information.|
 |<b>Postcondition</b>|System displays a log of edits to the Administrator.|
-|<b>Basic Flow</b>|<ol><li>Administrator navigates to the information of a particular person.</li><li>Administrator chooses to view the log of edits made to the information.</li><li>System displays the log of edits for the information.</li></ol>|
-|<b>Exceptions</b>|&nbsp;&nbsp;3. Administrator is not connected to the internet.<br>&emsp;&emsp;3.1. System displays a notification that the Administrator is not connected to the internet.<br>&emsp;&emsp;3.2. System returns to the original page where the Administrator clicked the link (No change).|
-|<b>Tests</b>|<ol><li>Test that there is a method for Administrators to select to view the log of information about a person.</li><li>Test that the method is something the Administrator can successfully interact with.</li><li>Test that the Administrator is shown the correct information.</li><li>Test that if the Administrator is not connected to the internet, that they are notified of it.</li><li>Test that if the Administrator is not connected to the internet, then they remain on the same page (No 404, etc.)</li></ol>|
+|<b>Basic Flow</b>|<ol><li>Administrator navigates to the trail of audits page.</li>
+<li>System displays the log of edits for the information.</li></ol>|
+|<b>Exceptions</b>|&nbsp;&nbsp;3. Administrator is not connected to the internet.<br>&emsp;&emsp;3.1. System displays a notification that the Administrator is not connected to the internet.<br>&emsp;&emsp;3.2. System returns to the original page.|
+
 
 |10||
 |---|---|
