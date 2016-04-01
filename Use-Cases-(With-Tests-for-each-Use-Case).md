@@ -119,6 +119,8 @@ Note: With regards to tests, there are going to be (1) acceptance tests and (2) 
 |<b>Basic Flow</b>|<ol><li>Administrator navigates to the trail of audits page.</li>
 <li>System displays the log of edits for the information.</li></ol>|
 |<b>Exceptions</b>|&nbsp;&nbsp;3. Administrator is not connected to the internet.<br>&emsp;&emsp;3.1. System displays a notification that the Administrator is not connected to the internet.<br>&emsp;&emsp;3.2. System returns to the original page.|
+|<b>Tests</b>|<ol><li>[u] Test that the admin cannot access if if not connected to the internet.</li><li>[u] Test that only admins can access the page.</li>
+</ol>|
 
 
 |10||
