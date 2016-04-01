@@ -1,3 +1,14 @@
+#Things before running tests:
+
+1: All tests were performed using the Chrome browser. I cannot guarantee that they will work on other browsers.
+
+2: The webpage MUST be in full screen mode, errors occur otherwise.
+
+3: Please do not interact with the webpage launched by the tests.
+
+4: Seemingly irrelevant details that may impact tests; tests were ran only on a 4k resolution.
+
+
 Known (bugs?) oddities with testing:
 
 Sometimes (random 50% chance) there will be an issue with the tests that raises the following message (or something quite similar).
