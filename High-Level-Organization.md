@@ -1,4 +1,4 @@
-#This is an initial plan for the division of labor for this project and is subject to change throughout the project.
+### This is an initial plan for the division of labor for this project and is subject to change throughout the project.
 
 # Theresa Ngo
 
