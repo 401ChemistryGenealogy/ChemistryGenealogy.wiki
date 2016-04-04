@@ -5,4 +5,5 @@ Here is the image for our current project schedule in a GANTT table format:
 #note 
 
 Use case 9 - Connor Shermeta
+<br></br>
 Use case 10 and 11- Steven Myers 
