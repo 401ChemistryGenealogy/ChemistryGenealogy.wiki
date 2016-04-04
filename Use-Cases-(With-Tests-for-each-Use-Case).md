@@ -111,7 +111,7 @@ Note: With regards to tests, there are going to be (1) acceptance tests and (2) 
 |<b>Trigger</b>|Administrator would like to view edits made|
 |<b>Precondition</b>|Edited information exists in the system.|
 |<b>Postcondition</b>|System displays a log of edits to the Administrator.|
-|<b>Basic Flow</b>|<ol><li>Administrator navigates to the trail of audits page. (currently under route /auditTrail)</li><li>System displays the log of edits for the information.</li></ol>|
+|<b>Basic Flow</b>|<ol><li>Administrator navigates to the admin panel.</li><li>Administrator clicks the view edits button.</li><li>Administrator navigates to the admin panel.</li>System displays the log of edits for all information.</ol>|
 |<b>Tests</b>|<ol><li>[u]Test that only admins can access the page.</li></ol>|
 
 |10||
