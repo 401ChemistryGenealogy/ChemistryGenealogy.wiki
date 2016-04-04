@@ -4,4 +4,5 @@ Here is the image for our current project schedule in a GANTT table format:
 
 #note 
 
-not that anyone cares, but Steven Myers is not fully attributed for his contributions in this chart. 
+Use case 9 - Connor Shermeta
+Use case 10 and 11- Steven Myers 
