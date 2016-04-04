@@ -2,7 +2,7 @@
 
 [Implementation Tech](#implementation_tech)
 
-___quick overview___: we're going to use an Angular-Django-MySQL stack. 
+___quick overview___: we're going to use an Angular-Ruby-SQLite stack. 
 
 please read the [initial software design first](https://github.com/401ChemistryGenealogy/ChemistryGenealogy/wiki/Initial-Software-Design)
 
@@ -24,21 +24,23 @@ The frontend server will be a [node.js](https://nodejs.org/en/) application usin
 
 Aside: [point to consider](http://stackoverflow.com/questions/9967887/node-js-itself-or-nginx-frontend-for-serving-static-files)
 
-<!--
-.v1
 
 Our backend server will be a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Ruby on Rails](http://rubyonrails.org/) (RoR) app. Like angular RoR has a proven track record of success with a very large and active community, and so we can again expect to find many online tutorials and various resources. RoR also has a reputation for being relatively easy to pick up and for fast prototyping. With the [latest version] (http://weblog.rubyonrails.org/releases/) there is the addition of a API mode. Using this mode we can limit the scope of the RoR app to performing RESTful services. The API mode is an integration of the [rails-api](https://github.com/rails-api/rails-api) project which has a history reaching back at least 4 years, so the maturity of this feature is present. [RoR resources](#ror_resources) 
--->
 
+<!--
+.v1
 Our backend server will be a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) [Python Django](https://www.djangoproject.com/) app.  Like angular django has a proven track record of success with a very large and active community, and so we can again expect to find many online tutorials and various resources. Django also has a reputation for being relatively easy to pick up and for fast prototyping. The backend server will perform tasks such as supplying application data or making changes to the database along with other application specific tasks such as authentication, ie, tasks that can not be performed on the client. 
 [django resources](#django_resources)
-
+-->
 ---
 
 ### Tier 3
 
-The database layer will be an [MySql server](https://www.mysql.com/). Again the factors that influenced this decision are primarily related to popularity. A high degree of popularity implies sufficient online resources and tutorials. MySql has been noted to be [very popular](https://www.wikivs.com/wiki/MySQL_vs_PostgreSQL#Popularity) in web applications. [MySql resources](#mysql_resources)
-
+The database layer will be an SQLite server. Again the factors that influenced this decision are primarily related to popularity. A high degree of popularity implies sufficient online resources and tutorials. 
+<!--
+.v1
+MySql has been noted to be [very popular](https://www.wikivs.com/wiki/MySQL_vs_PostgreSQL#Popularity) in web applications. [MySql resources](#mysql_resources)
+-->
 ---
 
 # implementation_tech
@@ -47,9 +49,12 @@ These are choices for technologies required to implement specific requirements o
 
 ### authentication
 
-requirement: 1. Registration and login
+requirement: Registration and login
 
-technology: Django has [authentication](https://docs.djangoproject.com/en/1.9/topics/auth/) built in and we'll just roll a simple angular password service for the front end. 
+technology: Ruby on Rails
+<!--
+.v1
+Django has [authentication](https://docs.djangoproject.com/en/1.9/topics/auth/) built in and we'll just roll a simple angular password service for the front end. 
 
 reason: It's much more efficient to use pre-built components of a framework than it is to build the component yourself. 
 
@@ -67,12 +72,12 @@ technology:
 > [pubmed](https://nsaunders.wordpress.com/2010/09/29/pubmed-searching-experiments-in-javascript/)
 
 > [pubmed example xml](http://www.ncbi.nlm.nih.gov/books/NBK3828/#publisherhelp.Example_of_a_Standard_XML)
-
+-->
 ___
 
 ### editing data
 
-requirement: 3. Editing/curating information about scientists, relations between scientists (supervised, studied with, collaborated on, …), ideas, …
+requirement: Editing/curating information about scientists, relations between scientists (supervised, studied with, collaborated on, …), ideas, …
 
 technology: Angular.js and d3.js will be employed in order to make editing relationships between these types of properties editable, and these changes will be pushed to the server. The technology is difficult to describe because we have to build it first. 
 
@@ -92,31 +97,40 @@ description: "Track changes to your models, for auditing or versioning. See how 
 reason: This project is under active development, has thorough documentation and 3755 stars on GitHub. 
 -->
 
-requirement: 4. Maintaining an audit trail of edits
+requirement: Maintaining an audit trail of edits
 
 
-technology: [django-reversion](https://github.com/etianen/django-reversion)
+technology: Ruby on Rails
+<!--
+.v1
+[django-reversion](https://github.com/etianen/django-reversion)
 description: "django-reversion is an extension to the Django web framework that provides comprehensive version control facilities."
 
 reason: This project has the most stars out of the similar projects in GitHub. 
-
+-->
 ___
 
 ### search 
 
-requirement: 5. Search
+requirement: Search
 
-technology: We will use the [Django ORM](http://tutorial.djangogirls.org/en/django_orm/index.html) perhaps combined with some hand written SQL to search the database. 
+technology: Ruby on Rails
+<!--
+.v1
+We will use the [Django ORM](http://tutorial.djangogirls.org/en/django_orm/index.html) perhaps combined with some hand written SQL to search the database. 
 
 reason: Using the ORM we might be able to circumvent writing cumbersome SQL by hand, but we might need a more fine-grained search, so in that case we'll implement our own SQL. 
-
+-->
 ___
 
 ### visualizations 
 
-requirement: 6. Interactive visualization and exploration (how are A and B related? What ideas contributed to idea X?) 
-
-technology: [D3.js](https://github.com/mbostock/d3) is a JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3 emphasizes web standards and combines powerful visualization components with a data-driven approach to DOM manipulation, giving you the full capabilities of modern browsers without tying yourself to a proprietary framework.
+requirement: Visualization 
+<!--
+.v1
+and exploration (how are A and B related? What ideas contributed to idea X?) 
+-->
+technology: [D3.js](https://github.com/mbostock/d3) is a JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3 emphasizes web standards and combines powerful visualization components with a data-driven approach to DOM manipulation, giving you the full capabilities of modern browsers without tying yourself to a proprietary framework. The library used specifically for this project is dagre/dagre-d3.
 
 reason: There are a plethora of examples and a number of books written about this library. Also the GitHub repository has 45k+ stars. 
 
@@ -142,7 +156,8 @@ reason: There are a plethora of examples and a number of books written about thi
 [ui-router example](https://github.com/angular-ui/ui-router/tree/master/sample)
 
 ---
-
+<!--
+.v1
 ### django_resources
 
 __note__: many of these resources focus on server-side rendering we're doing client-side rendering, ie, our application is in our browser, so there is no server side view or model (or controller?).
@@ -162,7 +177,7 @@ __note__: many of these resources focus on server-side rendering we're doing cli
 [simple refresher course](http://www.sqlcourse.com/)
 
 [full text search -- requirment 5?](http://dev.mysql.com/doc/refman/5.7/en/fulltext-search.html)
-
+-->
 ---
 
 ### HTML/CSS resources
