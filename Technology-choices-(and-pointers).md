@@ -51,7 +51,9 @@ These are choices for technologies required to implement specific requirements o
 
 requirement: Registration and login
 
-technology: Ruby on Rails
+technology: Ruby on Rails, bcrypt gem, and jwt gem
+
+reason: jwt is still in active development, and both have clear documentation and over 13 million downloads  
 <!--
 .v1
 Django has [authentication](https://docs.djangoproject.com/en/1.9/topics/auth/) built in and we'll just roll a simple angular password service for the front end. 
@@ -91,16 +93,15 @@ ___
 
 requirement: 4. Maintaining an audit trail of edits
 
-choice: [paper trail](https://github.com/airblade/paper_trail)
-description: "Track changes to your models, for auditing or versioning. See how a model looked at any stage in its lifecycle, revert it to any version, or restore it after it has been destroyed."
-
-reason: This project is under active development, has thorough documentation and 3755 stars on GitHub. 
+choice: 
 -->
 
 requirement: Maintaining an audit trail of edits
 
 
-technology: Ruby on Rails
+technology: Ruby on Rails, [paper trail](https://github.com/airblade/paper_trail)
+
+reason: This project is under active development, has thorough documentation, and 3755 stars on GitHub. 
 <!--
 .v1
 [django-reversion](https://github.com/etianen/django-reversion)
