@@ -1,4 +1,4 @@
-# Chemistry Genealogy Sprint 3 [56/100]
+# Chemistry Genealogy Sprint 3 [56.5/100]
 
 **Please note that this grade only evaluates your performance as a team. Individual efforts will most definitely be taken into account eventually at the end of project.**
 
